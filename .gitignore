@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+realizations/
+models/
+results/
+figures/
+plots/
+*.pt
+*.log
